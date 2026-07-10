@@ -12,19 +12,19 @@
 
 
 ## Free but not 16x/ unspecified:
-- https://physionet.org/content/chbmit/1.0.0/ (approx 43gb) (downloaded)
+- https://physionet.org/content/chbmit/1.0.0/ (approx 43gb) (on hold file too big)
 
 - https://github.com/pkaroly/Data-Driven-Estimation/blob/master/README.md (requires registration currently on hold)
 
-- https://www.researchgate.net/publication/308719109_EEG_Epilepsy_Datasets
+- https://www.researchgate.net/publication/308719109_EEG_Epilepsy_Datasets (left for further research)
 
-- https://www.upf.edu/web/ntsa/downloads/-/asset_publisher/xvT6E4pczrBw/content/2001-indications-of-nonlinear-deterministic-and-finite-dimensional-structures-in-time-series-of-brain-electrical-activity-dependence-on-recording-regi
+- https://www.upf.edu/web/ntsa/downloads/-/asset_publisher/xvT6E4pczrBw/content/2001-indications-of-nonlinear-deterministic-and-finite-dimensional-structures-in-time-series-of-brain-electrical-activity-dependence-on-recording-regi (downloaded)
 
-- https://physionet.org/content/siena-scalp-eeg/1.0.0/PN00/#files-panel
+- https://physionet.org/content/siena-scalp-eeg/1.0.0/PN00/#files-panel (on hold file too big)
 
-- https://data.mendeley.com/datasets/gg88rc79vv/4 (Approx 4gb)
+- https://data.mendeley.com/datasets/gg88rc79vv/4 (Approx 4gb) (downloaded)
 
-- https://isip.piconepress.com/projects/nedc/html/tuh_eeg/
+- https://isip.piconepress.com/projects/nedc/html/tuh_eeg/ (requires form)
 
 # Articles:
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC10235576/
