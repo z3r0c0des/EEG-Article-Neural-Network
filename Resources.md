@@ -12,9 +12,9 @@
 
 
 ## Free but not 16x/ unspecified:
-- https://physionet.org/content/chbmit/1.0.0/ (approx 43gb)
+- https://physionet.org/content/chbmit/1.0.0/ (approx 43gb) (downloaded)
 
-- https://github.com/pkaroly/Data-Driven-Estimation/blob/master/README.md
+- https://github.com/pkaroly/Data-Driven-Estimation/blob/master/README.md (requires registration currently on hold)
 
 - https://www.researchgate.net/publication/308719109_EEG_Epilepsy_Datasets
 
