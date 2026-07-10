@@ -1,11 +1,11 @@
 # Datasets
 
 ## Free and 16 x:
-- https://www.kaggle.com/competitions/seizure-detection/overview (approx 12gb)
+- https://www.kaggle.com/competitions/seizure-detection/overview (approx 12gb) (not used for copyright)
 
-- https://www.kaggle.com/competitions/seizure-prediction/data (approx 115gb)
+- https://www.kaggle.com/competitions/seizure-prediction/data (approx 115gb) (not used for copyright)
 
-- https://figshare.unimelb.edu.au/articles/dataset/Seizure_Data/6939809 (approx 13gb)
+- https://figshare.unimelb.edu.au/articles/dataset/Seizure_Data/6939809 (approx 13gb) (downloaded)
 
 ## Paid:
 - https://campus-technologies.de/en/the-european-epilepsy-database-2/ (multiple datasets 275 total)
