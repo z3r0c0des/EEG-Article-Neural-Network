@@ -5,7 +5,7 @@
 
 - https://www.kaggle.com/competitions/seizure-prediction/data (approx 115gb) (not used for copyright)
 
-- https://figshare.unimelb.edu.au/articles/dataset/Seizure_Data/6939809 (approx 13gb) (downloaded)
+- https://figshare.unimelb.edu.au/articles/dataset/Seizure_Data/6939809 (approx 13gb) (downloaded) (dropped, does not match the research idea requirements)
 
 ## Paid:
 - https://campus-technologies.de/en/the-european-epilepsy-database-2/ (multiple datasets 275 total)
